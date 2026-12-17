@@ -2,21 +2,24 @@
 
 I'm **Fahim Abser Navil**, a Full-Stack Developer from Dhaka, Bangladesh 🇧🇩
 
-I build modern web applications, scalable backend APIs, and AI-powered solutions. I enjoy working across the stack, from crafting responsive user interfaces to developing backend systems and integrating AI technologies.
+I build modern web applications, mobile applications, scalable backend APIs and AI-powered solutions. I enjoy working across the stack, from crafting responsive user interfaces to developing backend systems and integrating AI technologies.
 
 ## 🚀 About Me
 
 - 💻 Working with **React.js, Next.js, PHP, Laravel, and Node.js**
+- 📱 Developing mobile applications using **React Native**
 - 🎨 Building responsive UIs with **Bootstrap, Tailwind CSS, and DaisyUI**
 - ⚙️ Developing REST APIs and backend applications
-- 🗄️ Working with **MySQL, MongoDB, and Qdrant**
+- 🗄️ Working with **phpMyAdmin, MySQL, MongoDB, and Qdrant**
 - 🤖 Exploring **LLMs, Retrieval-Augmented Generation (RAG), and AI-powered applications**
-- 🔧 Experienced in API integration, data processing, and application deployment
+- 🔧 Experienced in API integration, application development, testing, and deployment
+- 📦 Experienced in building and testing mobile applications for client projects
 - 📚 Continuously learning and exploring new technologies
 
 ## 🛠️ Tech Stack
 
 ### Frontend Development
+
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" />
   <img width="12" />
@@ -33,7 +36,16 @@ I build modern web applications, scalable backend APIs, and AI-powered solutions
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="40" alt="Tailwind CSS" />
 </div>
 
+### Mobile App Development
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React Native" />
+</div>
+
+- **React Native:** Mobile application development, build generation, and testing.
+
 ### Backend Development
+
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" />
   <img width="12" />
@@ -44,7 +56,8 @@ I build modern web applications, scalable backend APIs, and AI-powered solutions
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="Express.js" />
 </div>
 
-### Databases & AI Technologies
+### Databases & Data Management
+
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
   <img width="12" />
@@ -53,16 +66,36 @@ I build modern web applications, scalable backend APIs, and AI-powered solutions
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" height="40" alt="Firebase" />
 </div>
 
-- **AI & RAG:** Ollama, Large Language Models (LLMs), Embeddings, Retrieval-Augmented Generation
+- **Database Management:** phpMyAdmin
 - **Vector Database:** Qdrant
-- **Tools & Deployment:** Git, GitHub, REST APIs, VPS, cPanel
+
+### AI & RAG Technologies
+
+- Ollama
+- Large Language Models (LLMs)
+- Qwen
+- Text Embeddings
+- Retrieval-Augmented Generation (RAG)
+- Vector Search
+- AI-powered Applications
+
+### Tools & Deployment
+
+- Git & GitHub
+- REST APIs
+- SSH
+- cPanel
+- Netlify
+- VPS & Linux CLI
+- PuTTY & WinSCP
 
 ## 🤖 What I'm Working On
 
-- Building AI-powered applications with LLMs and vector search
-- Improving RAG retrieval accuracy and natural-language query handling
-- Developing full-stack applications with modern frontend and backend technologies
-- Exploring better ways to build scalable and data-driven software
+- Building AI-powered applications using LLMs and vector search.
+- Improving RAG retrieval accuracy and natural-language query handling.
+- Developing full-stack applications with modern frontend and backend technologies.
+- Building mobile applications with React Native.
+- Exploring better ways to build scalable and data-driven software.
 
 ## 📫 Connect With Me
 
